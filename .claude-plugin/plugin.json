@@ -1,0 +1,9 @@
+{
+  "name": "plugin-portal",
+  "version": "0.1.0",
+  "description": "Cross-cutting skills and commands for the DIFFER Portal (portal frontend + aca-portal-api backend). Loaded by Claude in both repos to share architecture, API contract, access control, and workflow conventions.",
+  "author": {
+    "name": "DIFFER"
+  },
+  "homepage": "https://github.com/differgroup/plugin-portal"
+}
